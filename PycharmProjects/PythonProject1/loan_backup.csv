@@ -1,0 +1,2 @@
+name,account_number,current_loan,paid_loan,loan_type
+"('harshit', 4490707546, 81102, 6554, None)","('rohit', 2216144872, 45666, 0, None)","('rohit', 2216144872, 76554, 0, None)","('Pallavi', 1289432057, 56556, 0, None)","('aman', 5052841905, 300000, 0, 'gold loan')"

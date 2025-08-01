@@ -1,0 +1,25 @@
+2025-04-18 22:54:33,947 - INFO - The user 4490707546 transfer amount: 120 to user 2216144872
+2025-04-18 22:55:55,172 - INFO - user 2216144872 is entered for information
+2025-04-18 22:56:31,795 - INFO - user 2216144872 passes 200 into the account
+2025-04-18 22:56:31,816 - INFO - user 2216144872 added more than 5 millon
+2025-04-18 22:57:06,113 - INFO - user 2216144872 takes 5060 from the account
+2025-04-18 22:57:06,113 - INFO -  user 2216144872 tries to take more than 2 millon
+2025-04-18 22:58:46,382 - INFO - Maintance 38528 entered to system
+2025-04-18 23:04:52,419 - INFO - Maintance 38528 entered to system
+2025-04-18 23:05:05,052 - INFO - Maintaince 38528 opened info logs
+2025-04-18 23:06:01,497 - INFO - Manager 1001 login to system 
+2025-04-18 23:06:41,797 - INFO - Manager 1001 login to system 
+2025-04-18 23:08:41,649 - INFO - Manager 1001 login to system 
+2025-04-18 23:31:25,936 - INFO - Manager 1001 login to system 
+2025-04-18 23:33:46,185 - INFO - Manager 1001 added admin 544566
+2025-04-18 23:53:22,689 - INFO - Admin 544566 login to system
+2025-04-18 23:54:21,905 - INFO - The account 2598451997 is deleted by admin 544566
+2025-05-08 03:04:09,582 - INFO - Admin 368091 login to system
+2025-05-08 03:04:56,764 - INFO - admin 368091 add a user 4633661100
+2025-05-08 03:05:03,247 - INFO - Admin 368091 logout from system!!
+2025-05-29 14:42:00,050 - INFO - user 4490707546 passes 10000000 into the account
+2025-05-29 14:42:00,123 - INFO - user 4490707546 added more than 5 millon
+2025-05-29 15:21:27,105 - INFO - user 4490707546 is entered for information
+2025-06-04 08:20:07,624 - INFO - user 2216144872 passes 3440 into the account
+2025-06-04 08:20:07,659 - INFO - user 2216144872 added more than 5 millon
+2025-06-18 09:36:30,115 - INFO - Admin 368091 login to system

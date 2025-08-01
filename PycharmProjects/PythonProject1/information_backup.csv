@@ -1,0 +1,2 @@
+name,age,city,account_number,balance,password,pin,current_loan,ATM
+"('harshit', 21, 'kanpur', 4490707546, 39699, 'Harshiteve', 5666, None, 363288450264)","('rohit', 32, 'rura', 2216144872, 45006580, 'Rohit@1234', 9903, 76554, None)","('pallavi', 30, 'noida', 1289432057, 450000000, 'Pallavi@1234', 7800, 56556, None)","('nikhil', 21, 'noida', 9046050320, 4500, 'huhuh', 7665, None, None)","('aman', 22, 'bihar', 5052841905, 7557574, 'aman1234', 3456, 300000, None)"
